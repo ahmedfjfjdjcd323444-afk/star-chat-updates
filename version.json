@@ -1,12 +1,12 @@
 {
-  "version": "1.2.4",
-  "released_at": "2026-12-10T15:22:44Z",
+  "version": "1.3.0",
+  "released_at": "2026-12-10T16:01:53Z",
   "grace_days": 3,
   "grace_basis": "first_seen",
   "force_immediate": false,
-  "download_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.2.4/StarChat-Windows-v1.2.4.zip",
-  "installer_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.2.4/StarChatInstaller.exe",
+  "download_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.0/StarChat-Windows-v1.3.0.zip",
+  "installer_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.0/StarChatInstaller-v1.3.0.exe",
   "exe_name": "StarChat.exe",
-  "sha256": "84a94ce30e38dda6abb7997f6f3ee98bf5b2a000618133c9b9501802f3e7908e",
-  "changelog": "إصلاح ميزة الرد على الرسائل: كانت تتوقف بصمت بسبب خطأ برمجي (دالة ناقصة في كود المحادثة الفردية واسم غير موجود في الشاشة الرئيسية) - الآن الرد يعمل في الخاص والجروبات على جميع الرسائل. قاعدة البيانات سليمة ولا تحتاج تشغيل أي SQL جديد."
+  "sha256": "0fc8f750bc90d14829850eaddb976f89971806fac4d30d18e13e1c569fcad9e8",
+  "changelog": "الإصدار 1.3.0 — نافذة واحدة وإشعارات وأرقام مستخدمين\n\nجديد في هذا الإصدار:\n- نافذة واحدة فقط: كل الأقسام داخل النافذة الرئيسية بدون تبديل بين النوافذ (الأصدقاء، الدردشة العامة، الإشعارات، الإعدادات).\n- زر «رجوع» يعيدك للواجهة الرئيسية من داخل المحادثات.\n- تبويب الإشعارات: يجمع الرسائل غير المقروءة وطلبات الصداقة، والنقر على الإشعار ينقلك إلى مكانه مباشرة، ولا يُظهر أرقام المستخدمين.\n- إضافة صديق بالرقم: لكل حساب رقم مستخدم تلقائي يظهر تحت الاسم. ملاحظة للمطور: نفّذ القسم 15 من ملف SQL في Supabase لتفعيل الأرقام.\n- تسجيل الخروج وحذف الحساب أصبحا داخل الإعدادات بدلاً من الشاشة الرئيسية، وحذف الحساب يزيل بياناتك من التطبيق نهائياً.\n- التطبيق يعمل في الخلفية عند الإغلاق مع أيقونة في شريط المهام: نقر مزدوج للعودة، والخروج الكامل من قائمة الأيقونة.\n- إزالة المكالمات مؤقتاً حتى اعتماد خدمة WebRTC متوافقة، مع إبقاء كل بقية الميزات كما هي."
 }
