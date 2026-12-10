@@ -1,12 +1,12 @@
 {
-  "version": "1.2.3",
-  "released_at": "2026-11-25T15:15:05Z",
+  "version": "1.2.4",
+  "released_at": "2026-12-10T15:22:44Z",
   "grace_days": 3,
   "grace_basis": "first_seen",
   "force_immediate": false,
-  "download_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.2.3/StarChat-Windows-v1.2.3.zip",
-  "installer_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.2.3/StarChatInstaller.exe",
+  "download_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.2.4/StarChat-Windows-v1.2.4.zip",
+  "installer_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.2.4/StarChatInstaller.exe",
   "exe_name": "StarChat.exe",
-  "sha256": "2def61a6556783baaf17ce0d596f02f17da26756ae9a7818f1b821565b578cdf",
-  "changelog": "إصلاح رسالة فشل حفظ خاطئة في تبويب المكالمات بلوحة المطور: الحفظ كان ينجح فعلاً لكن الخادم يرجع 204 (نجاح بدون محتوى) وكان التطبيق يعرضه كفشل بسبب فارغ. الآن 204 تُعامل كنجاح مع رسالة تأكيد، وأي خطأ مستقبلي سيعرض رقم HTTP إن كان النص فارغاً."
+  "sha256": "84a94ce30e38dda6abb7997f6f3ee98bf5b2a000618133c9b9501802f3e7908e",
+  "changelog": "إصلاح ميزة الرد على الرسائل: كانت تتوقف بصمت بسبب خطأ برمجي (دالة ناقصة في كود المحادثة الفردية واسم غير موجود في الشاشة الرئيسية) - الآن الرد يعمل في الخاص والجروبات على جميع الرسائل. قاعدة البيانات سليمة ولا تحتاج تشغيل أي SQL جديد."
 }
