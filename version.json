@@ -1,12 +1,12 @@
 {
-  "version": "1.3.1",
-  "released_at": "2026-12-11T11:57:27Z",
+  "version": "1.3.2",
+  "released_at": "2026-12-11T13:27:56Z",
   "grace_days": 3,
   "grace_basis": "first_seen",
   "force_immediate": false,
-  "download_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.1/StarChat-Windows-v1.3.1.zip",
-  "installer_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.1/StarChatInstaller-v1.3.1.exe",
+  "download_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.2/StarChat-Windows-v1.3.2.zip",
+  "installer_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.2/StarChatInstaller-v1.3.2.exe",
   "exe_name": "StarChat.exe",
-  "sha256": "b43c1f9d9be33f6bcefb9cea8944239c250824a385e3c0e44b0a14c451f8184b",
-  "changelog": "الإصدار 1.3.1 — تنظيف الواجهة وإصلاح الإغلاق\n\nجديد في هذا الإصدار:\n- واجهة مرتبة: تبويبات حقيقية أعلى النافذة (الأصدقاء، الدردشة العامة، الإشعارات، الإعدادات) بدل الأزرار المتناثرة.\n- المحادثة الخاصة ولوحة المطور تُفتحان كتبويب إضافي داخل نفس النافذة مع زر «رجوع» داخل الصفحة.\n- أزرار الدعم الفني وفحص التحديثات ولوحة المطور نقلت إلى صفحة الإعدادات، فصارت الشاشة الرئيسية نظيفة تماماً.\n- عدّاد الإشعارات غير المقروءة يظهر على تبويب الإشعارات.\n- إصلاح زر الإغلاق: عند أول إغلاق تظهر رسالة توضيحية أن التطبيق يعمل بالخلفية، وأيقونة شريط المهام تعمل بنقرة واحدة، وإذا تعذّر تشغيل الأيقونة يخرج التطبيق فعلياً بدل أن يبقى معلقاً."
+  "sha256": "1bae2d71566c5583ad7f1aeb19db112d4c5114c54daf5c5410b575180d8a44eb",
+  "changelog": "الإصدار 1.3.2 — نطق النسبة في المثبّت وتنظيف الحسابات المحذوفة\n\nجديد في هذا الإصدار:\n- المثبّت (المحدّث) ينطق النسبة المئوية بصوت عالٍ عند كل تغيّر فيها (1، 2، 3، 4...) بدون تكرار ولا تراكم، والنطق يتبع آخر نسبة فوراً إذا سرع التنزيل.\n- للمطور: نفّذ القسم 16 من ملف SQL في Supabase لتنظيف الحسابات المحذوفة من لوحة المطور (يشطف الصفوف اليتيمة لحسابات حُذفت من الإعدادات أو من لوحة Supabase، ويمكن إعادة تنفيذه متى شئت)."
 }
