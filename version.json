@@ -1,12 +1,12 @@
 {
-  "version": "1.3.2",
-  "released_at": "2026-12-11T13:27:56Z",
+  "version": "1.3.3",
+  "released_at": "2026-12-11T14:14:07Z",
   "grace_days": 3,
   "grace_basis": "first_seen",
   "force_immediate": false,
-  "download_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.2/StarChat-Windows-v1.3.2.zip",
-  "installer_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.2/StarChatInstaller-v1.3.2.exe",
+  "download_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.3/StarChat-Windows-v1.3.3.zip",
+  "installer_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.3/StarChatInstaller-v1.3.3.exe",
   "exe_name": "StarChat.exe",
-  "sha256": "1bae2d71566c5583ad7f1aeb19db112d4c5114c54daf5c5410b575180d8a44eb",
-  "changelog": "الإصدار 1.3.2 — نطق النسبة في المثبّت وتنظيف الحسابات المحذوفة\n\nجديد في هذا الإصدار:\n- المثبّت (المحدّث) ينطق النسبة المئوية بصوت عالٍ عند كل تغيّر فيها (1، 2، 3، 4...) بدون تكرار ولا تراكم، والنطق يتبع آخر نسبة فوراً إذا سرع التنزيل.\n- للمطور: نفّذ القسم 16 من ملف SQL في Supabase لتنظيف الحسابات المحذوفة من لوحة المطور (يشطف الصفوف اليتيمة لحسابات حُذفت من الإعدادات أو من لوحة Supabase، ويمكن إعادة تنفيذه متى شئت)."
+  "sha256": "8c7b4687d75ac21ad2fc2ce26cfc870f1d32ee2a52088e60a2bc282ef4816bb7",
+  "changelog": "الإصدار 1.3.3 — أرقام المستخدمين من 10 خانات\n\nجديد في هذا الإصدار:\n- رقم المستخدم أصبح من 10 أرقام، والنظام يؤلّف رقماً تلقائياً لكل حساب جديد.\n- تبويب الاسم الظاهر أصبح فيه مربعان: مربع الاسم ومربع رقمك الخاص مع زر نسخ الرقم.\n- لوحة المطور تعرض رقم كل مستخدم في القائمة، ويقدر المطور يعيّن رقماً معيّناً من 10 خانات لأي مستخدم (ويمنعه من رقم مستخدم بالفعل).\n- للمطور: نفّذ القسم 17 من ملف SQL في Supabase (شرطه تنفيذ القسم 15 قبلها) لتحويل الأرقام القديمة لصيغة 10 خانات."
 }
