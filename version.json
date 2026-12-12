@@ -1,12 +1,12 @@
 {
-  "version": "1.3.9",
-  "released_at": "2026-12-12T08:22:49Z",
+  "version": "1.3.10",
+  "released_at": "2026-12-12T08:36:07Z",
   "grace_days": 3,
   "grace_basis": "first_seen",
   "force_immediate": false,
-  "download_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.9/StarChat-Windows-v1.3.9.zip",
-  "installer_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.9/StarChatInstaller-v1.3.9.exe",
+  "download_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.10/StarChat-Windows-v1.3.10.zip",
+  "installer_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.10/StarChatInstaller-v1.3.10.exe",
   "exe_name": "StarChat.exe",
-  "sha256": "129ced80cf9f7aee17b95bdc7e15e80abe9f73bf6233167a6c5b37e7756fcf21",
-  "changelog": "الإصدار 1.3.9 — إصلاح قائمة أيقونة الخلفية\n\nإصلاح:\n- قائمة الزر الأيمن على أيقونة شريط المهام لم تكن تُفتح أبداً (خطأ تقني: عرض القائمة من الأيقونة بدل الطريقة الرسمية التي يستدعيها النظام نفسه).\n- الحين الزر الأيمن يفتح القائمة فوراً عند المؤشر: إخفاء النافذة إذا ظاهرة، إظهار النافذة إذا مخفية، والخروج الفعلي من التطبيق — وبلغة التطبيق الحالية."
+  "sha256": "4beb4985e678f929e2c91d2ec29555e99c79f6a0fc5afd6969d0d83e281f774e",
+  "changelog": "الإصدار 1.3.10 — إصلاح إشعارات الدسكتوب\n\nإصلاح:\n- إشعارات الدسكتوب لم تكن تظهر في بعض الأجهزة رغم أن النظام يقبلها بصمت (سلوك معروف بمكوّن الإشعارات على ويندوز مع النوافذ المخفية).\n- الحين الإشعار يُرسل عبر أيقونة الخلفية أولاً (الأكثر موثوقية على ويندوز) مع الاحتفاظ بإشعار النظام كاحتياطي.\n- فحص فوري للإشعارات لحظة إخفاء التطبيق للخلفية — لا انتظار 30 ثانية، ما وصل وأنت مخفي يطلع مباشرة.\n\nتذكير: الإشعارات تعمل فقط عندما تكون نافذة التطبيق مخفية بالخلفية، وبأحدث رسالة/طلب/قبول/رسائل عامة جديدة."
 }
