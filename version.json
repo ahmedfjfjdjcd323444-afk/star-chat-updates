@@ -1,12 +1,12 @@
 {
-  "version": "1.3.13",
-  "released_at": "2026-12-14T07:29:38Z",
+  "version": "1.3.14",
+  "released_at": "2026-12-14T07:57:00Z",
   "grace_days": 3,
   "grace_basis": "first_seen",
   "force_immediate": false,
-  "download_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.13/StarChat-Windows-v1.3.13.zip",
-  "installer_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.13/StarChatInstaller-v1.3.13.exe",
+  "download_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.14/StarChat-Windows-v1.3.14.zip",
+  "installer_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.14/StarChatInstaller-v1.3.14.exe",
   "exe_name": "StarChat.exe",
-  "sha256": "cac761978a72465feda172c62aa20e37edb63e164b5915925221591537e10630",
-  "changelog": "الإصدار 1.3.13 — إصلاح أسماء ردود التذاكر\n\nإصلاح:\n- عند إرسال رد ثانٍ على تذكرتك كان اسمك يظهر «المطور» بدلاً من «أنت» — السبب أن دالة قاعدة البيانات كانت تخزن وسم «المطور» لأي رد بتمييز.\n- الحل: دالة الإرسال الجديدة تعتمد على الهوية الفعلية (صاحب التذكرة = أنت، وغيره بصلاحية المطور = المطور)، والعرض في التطبيق يقارن المرسل الحقيقي بالاسم المخزن.\n- الردود القديمة المخزنة بأسماء خاطئة تُصحح تلقائياً عند تنفيذ القسم 20 من ملف SQL (مطلوب من المطور)."
+  "sha256": "f1d69564a6c475a5693ef37750e93faeed5d629868e9fb79194225edcf7c8214",
+  "changelog": "الإصدار 1.3.14 — رسالة تحديث يدوي عند فشل الاتصال\n\nتحسين:\n- عند فشل فحص التحديثات (شبكة أو شهادات)، رسالة الخطأ الآن تعرض رابط تحميل أحدث نسخة مباشرة — لأن الأجهزة على نسخ أقدم من 1.3.7 شبهتها شبكة الاتصال معطلة ولا تستطيع تحديث نفسها بنفسها، وتحتاج تثبيت يدوي لمرة واحدة فقط.\n- تم التحقق بفك حزمة النسخة المنشورة: ملف الشهادات الأمنية (226 شهادة) موجود فعلياً داخل النسخ من 1.3.7 فصاعداً — فالمشكلة إن ظهرت على جهاز ما تعني أنه على نسخة قديمة ويكفي تثبيت أحدث نسخة يدوياً مرة واحدة."
 }
