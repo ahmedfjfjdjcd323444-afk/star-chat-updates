@@ -1,12 +1,12 @@
 {
-  "version": "1.3.15",
-  "released_at": "2026-12-17T17:37:13Z",
+  "version": "1.3.16",
+  "released_at": "2026-12-23T18:53:30Z",
   "grace_days": 3.0,
   "grace_basis": "first_seen",
   "force_immediate": false,
-  "download_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.15/StarChat-Windows-v1.3.15.zip",
-  "installer_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.15/StarChatInstaller-v1.3.15.exe",
+  "download_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.16/StarChat-Windows.zip",
+  "installer_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.16/StarChatInstaller.exe",
   "exe_name": "StarChat.exe",
-  "sha256": "a07451860e0268493099d6410d04211c9317d6a195b3ac90762db57641b64317",
-  "changelog": "New: direct WebRTC voice calls. Voice travels directly between devices over WebRTC (aiortc); signaling goes through private Supabase Realtime channels; ICE uses Google STUN plus the configured ExpressTURN relay. If the connection drops or fails, the app automatically retries up to 3 times before showing a clear error. A voice-call button was added to the private chat toolbar; calls can be toggled and usage tracked from the developer panel."
+  "sha256": "25df10786bfb4d6b3c5d2d5f6afe91665f90350e0b57651e17abe11e4e71ab73",
+  "changelog": "New (developer): LiveKit voice-cleanup engine for calls - when a LiveKit server is configured in the developer panel, call audio flows through it with echo cancellation, noise suppression, high-pass filtering and auto gain; a second app instance can now be opened from the developer panel for testing (manual login, opens behind the main window, developer-only). Calls fall back to direct P2P + TURN when LiveKit is not configured."
 }
