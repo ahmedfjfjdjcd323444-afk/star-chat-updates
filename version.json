@@ -1,12 +1,12 @@
 {
-  "version": "1.3.16",
-  "released_at": "2026-12-23T18:53:30Z",
+  "version": "1.3.17",
+  "released_at": "2026-12-24T09:09:11Z",
   "grace_days": 3.0,
   "grace_basis": "first_seen",
   "force_immediate": false,
-  "download_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.16/StarChat-Windows.zip",
-  "installer_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.16/StarChatInstaller.exe",
+  "download_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.17/StarChat-Windows.zip",
+  "installer_url": "https://github.com/ahmedfjfjdjcd323444-afk/star-chat-updates/releases/download/v1.3.17/StarChatInstaller.exe",
   "exe_name": "StarChat.exe",
-  "sha256": "25df10786bfb4d6b3c5d2d5f6afe91665f90350e0b57651e17abe11e4e71ab73",
-  "changelog": "New (developer): LiveKit voice-cleanup engine for calls - when a LiveKit server is configured in the developer panel, call audio flows through it with echo cancellation, noise suppression, high-pass filtering and auto gain; a second app instance can now be opened from the developer panel for testing (manual login, opens behind the main window, developer-only). Calls fall back to direct P2P + TURN when LiveKit is not configured."
+  "sha256": "b7bf03aeb99baf5ac481861a7f1539bab356931c7dfb7b5da9bb7c900ec3cacc",
+  "changelog": "Rework: LiveKit is now used only as the local voice-cleanup engine. Call audio keeps traveling directly between devices (P2P + TURN) exactly as before; the LiveKit engine processes the microphone locally (echo cancellation, noise suppression, high-pass, auto gain) before sending, and no LiveKit server or account is needed. The developer panel got a voice-cleanup on/off switch (SQL section 21), and the developer second instance stays unchanged."
 }
